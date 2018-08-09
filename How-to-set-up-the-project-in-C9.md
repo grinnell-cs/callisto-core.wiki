@@ -1,8 +1,11 @@
 # Survivor Support: Cloud9 IDE Setup
 
 ## 1. Create Your Workspace
+
 Name: callisto-core
+
 Template: 'Django'
+
 Github clone: git@github.com:grinnell-cs/callisto-core.git
 
 
@@ -10,7 +13,7 @@ Github clone: git@github.com:grinnell-cs/callisto-core.git
 
 Run the commands in all these sections, in order.
 
-### a. System Dependencies (OSX)
+### System Dependencies (OSX)
 
 - git (preinstalled on c9)
 - postgres (comes preinstalled on c9)
@@ -23,7 +26,7 @@ via
 
     curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
     
-### b. Local Environment Setup
+### Local Environment Setup
     # If you haven't cloned the repo yet, uncomment the next line
     # git clone git@github.com:grinnell-cs/callisto-core.git 
     cd callisto-core
