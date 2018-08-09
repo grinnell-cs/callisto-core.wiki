@@ -35,8 +35,8 @@ In your .bashrc or .profile, paste:
     eval "$(pyenv virtualenv-init -)"
     
 ### Local Environment Setup
-    # If you forgot to clone the repo when creating your workspace, uncomment the next line
-    # git clone https://github.com/grinnell-cs/callisto-core.git 
+Make sure you have cloned the repo before running these next steps!
+
     exec bash -l
     cd ~/workspace
     export PYTHON_VERSION=`cat runtime.txt | sed -e 's/python-//'`
