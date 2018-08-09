@@ -1,5 +1,8 @@
 # Survivor Support: Cloud9 IDE Setup
 
+## Note: This has been adapted from the callisto-core/docs/DEVELOPMENT.md file with slight modifications to accommodate working on c9. 
+If you encounter errors, referring to the [old repo installation instructions](https://github.com/grinnell-cs/survivor-support/wiki/Set-up-the-project-%28Cloud9%29) might help.
+
 ## 1. Create Your Workspace
 
 Clone from Git: https://github.com/grinnell-cs/callisto-core.git
@@ -41,27 +44,14 @@ via
 
 ## 3. Running
 
-The tests
-
-    make test
-
-The demo app
-
 Before you can launch your demo site through c9, you have to add yourself as an allowed host:
 
-In ~/workspace/survivor-support/callisto_core/utils/settings.py, add
+In `~/workspace/callisto_core/utils/settings.py`, add
     ALLOWED_HOSTS = ['<workspace-name>-<user-name>.c9users.io']"
 
-To start the website, run the script in ~/workspace/callisto_core/start-website.sh. This runs the following commands:
+To start the website, run the script in `~/workspace/start-website.sh`. This runs the following commands:
     sudo service postgresql start
     source ~/workspace/.venv/bin/activate
     python ~/workspace/manage.py runserver 0.0.0.0:8080
 
 Your app will run at `<workspace-name>-<user-name>.c9users.io` where `<workspace-name>` is the name of your workspace and `<user-name>` is your username on c9.
-
-
-
-Your local demo application should match the live version present at https://callisto-core.herokuapp.com/
-
-## Note: This has been adapted from the callisto-core/docs/DEVELOPMENT.md file with slight modifications to accommodate working on c9. 
-If you encounter errors, referring to the [old repo installation instructions](https://github.com/grinnell-cs/survivor-support/wiki/Set-up-the-project-%28Cloud9%29) might help.
