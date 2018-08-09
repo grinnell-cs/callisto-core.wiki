@@ -27,6 +27,12 @@ Install the following
 via
 
     curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+
+In your .bashrc or .profile, paste:
+
+    export PATH="/home/ubuntu/.pyenv/bin:$PATH"
+    eval "$(pyenv init -)"
+    eval "$(pyenv virtualenv-init -)"
     
 ### Local Environment Setup
     # If you forgot to clone the repo when creating your workspace, uncomment the next line
