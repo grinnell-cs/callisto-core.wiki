@@ -64,4 +64,4 @@ To start the website, run the script in `~/workspace/start-website.sh`. This run
     source ~/workspace/.venv/bin/activate
     python ~/workspace/manage.py runserver 0.0.0.0:8080
 
-Your app will run at `<workspace-name>-<user-name>.c9users.io` where `<workspace-name>` is the name of your workspace and `<user-name>` is your username on c9.
+Your app will run at `<workspace-name>-<user-name>.c9users.io`.
