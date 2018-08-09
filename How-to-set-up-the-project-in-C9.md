@@ -1,6 +1,6 @@
 # Survivor Support: Cloud9 IDE Setup
 
-This has been adapted from the callisto-core/docs/DEVELOPMENT.md file with slight modifications to accommodate working on c9. 
+This has been adapted from callisto-core/docs/DEVELOPMENT.md with slight modifications to accommodate working on c9. 
 If you encounter errors, referring to the [old repo installation instructions](https://github.com/grinnell-cs/survivor-support/wiki/Set-up-the-project-%28Cloud9%29) might help.
 
 ## 1. Create Your Workspace
