@@ -3,6 +3,7 @@
 ## 1. Create Your Workspace
 
 Clone from Git: https://github.com/grinnell-cs/callisto-core.git
+
 Template: 'Django'
 
 
