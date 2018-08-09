@@ -2,11 +2,8 @@
 
 ## 1. Create Your Workspace
 
-Name: callisto-core
-
+Clone from Git: https://github.com/grinnell-cs/callisto-core.git
 Template: 'Django'
-
-Github clone: (git@github.com:grinnell-cs/callisto-core.git)
 
 
 ## 2. Installation
@@ -16,7 +13,7 @@ Run the commands in all these sections, in order.
 ### System Dependencies (OSX)
 
 - git (preinstalled on c9)
-- postgres (comes preinstalled on c9)
+- postgres (preinstalled)
 - pyenv
 
 Install the following
