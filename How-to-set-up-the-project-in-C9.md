@@ -29,8 +29,9 @@ via
     curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
     
 ### Local Environment Setup
-    # If you haven't cloned the repo yet, uncomment the next line
+    # If you forgot to clone the repo when creating your workspace, uncomment the next line
     # git clone git@github.com:grinnell-cs/callisto-core.git 
+
     cd callisto-core
     export PYTHON_VERSION=`cat runtime.txt | sed -e 's/python-//'`
     pyenv install $PYTHON_VERSION -s -v # this takes a little longer than the other steps
