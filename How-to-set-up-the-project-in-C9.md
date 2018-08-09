@@ -37,7 +37,7 @@ In your .bashrc or .profile, paste:
 ### Local Environment Setup
     # If you forgot to clone the repo when creating your workspace, uncomment the next line
     # git clone https://github.com/grinnell-cs/callisto-core.git 
-    cd callisto-core
+    cd ~/workspace
     export PYTHON_VERSION=`cat runtime.txt | sed -e 's/python-//'`
     pyenv install $PYTHON_VERSION -s -v # this takes a little longer than the other steps
     pyenv local $PYTHON_VERSION
