@@ -48,8 +48,9 @@ via
 Before you can launch your demo site through c9, you have to add yourself as an allowed host:
 
 In `~/workspace/callisto_core/utils/settings.py`, add
-    ALLOWED_HOSTS = ['<workspace-name>-<user-name>.c9users.io']
-
+```
+  ALLOWED_HOSTS = ['<workspace-name>-<user-name>.c9users.io']
+```
 To start the website, run the script in `~/workspace/start-website.sh`. This runs the following commands:
     sudo service postgresql start
     source ~/workspace/.venv/bin/activate
