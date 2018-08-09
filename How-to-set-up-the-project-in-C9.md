@@ -6,7 +6,7 @@ Name: callisto-core
 
 Template: 'Django'
 
-Github clone: git@github.com:grinnell-cs/callisto-core.git
+Github clone: (git@github.com:grinnell-cs/callisto-core.git)
 
 
 ## 2. Installation
