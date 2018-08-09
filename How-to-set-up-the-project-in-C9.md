@@ -52,6 +52,7 @@ In `~/workspace/callisto_core/utils/settings.py`, add
 ALLOWED_HOSTS = ['<workspace-name>-<user-name>.c9users.io']
 ```
 To start the website, run the script in `~/workspace/start-website.sh`. This runs the following commands:
+    
     sudo service postgresql start
     source ~/workspace/.venv/bin/activate
     python ~/workspace/manage.py runserver 0.0.0.0:8080
